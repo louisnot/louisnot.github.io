@@ -1,14 +1,10 @@
-# FOLLOWER TRACKER FOR MILESTONES
-As of 2025/04/23 146 followers
+# louisnot.github.io
 
-# React + TypeScript + Vite app
+The root of https://louisnot.github.io/. The page only forwards to https://louisnot.github.io/mfp/, the website of
+Move Fat Potato and Fat Potator Board (repo `louisnot/mfp`).
 
-Created to track my follower numbers ==> https://louisnot.github.io/
-  - I need to build a way to get the number of followers updated automatically. 
-
-Everytime I reach a new milestone the hall of fame will be updated
-Be sure to leave a follow on Instagram ==> https://instagram.com/louis.not
-
+`public/app-ads.txt` must stay here: Google reads it from the root of the address, never from `/mfp/`.
+A push to `main` publishes the site.
 
 # Python script
 Not working properly to get the number of followers and META API does not allow to fetch data from non business profiles even though public

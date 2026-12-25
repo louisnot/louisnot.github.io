@@ -1,12 +1,4 @@
 import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
-import tailwindcss from '@tailwindcss/vite'
 
-// https://vite.dev/config/
-export default defineConfig({
-  plugins: [
-    react(),
-    tailwindcss()
-  ],
-  base: "/",
-})
+// One plain page. Everything in public/ (app-ads.txt included) is copied to the root of the site.
+export default defineConfig({ base: '/' })
